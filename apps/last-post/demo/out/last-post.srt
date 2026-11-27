@@ -1,0 +1,39 @@
+1
+00:00:03,203 --> 00:00:06,274
+Every December, one blanket cut-off date breaks
+
+2
+00:00:06,274 --> 00:00:09,803
+down across carriers, islands, and warehouse backlogs.
+
+3
+00:00:10,766 --> 00:00:14,115
+Switch to Warehouse capacity to see which pick-pack
+
+4
+00:00:14,115 --> 00:00:17,136
+days are saturated and rolling orders forward.
+
+5
+00:00:17,991 --> 00:00:21,856
+Toggle to Marketing view to inspect the public safe-by dates,
+
+6
+00:00:21,856 --> 00:00:25,151
+held one business day ahead of the internal cut-off.
+
+7
+00:00:25,960 --> 00:00:29,100
+Published promises can move earlier at any time, while
+
+8
+00:00:29,100 --> 00:00:32,240
+moving a promise later requires a 30-character reason.
+
+9
+00:00:33,050 --> 00:00:36,923
+Customer care watches the Late bag to spot every open
+
+10
+00:00:36,923 --> 00:00:41,380
+order whose backlog and transit slack push it past Christmas.
